@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aquacore | Underwater IoT & AI Monitoring</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ocean-deep: #050b1a;
+            --ocean-mid: #0a1f3d;
+            --ocean-light: #163262;
+            --accent-blue: #3a94ff;
+            --text-slate: #8892b0;
+            --text-light: #ccd6f6;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--ocean-deep);
+            color: var(--text-light);
+            scroll-behavior: smooth;
+        }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        .gradient-text {
+            background: linear-gradient(135deg, #ffffff 0%, var(--accent-blue) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-card {
+            background: rgba(10, 31, 61, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(58, 148, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            border-color: var(--accent-blue);
+            transform: translateY(-5px);
+        }
+        .nav-link {
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: var(--accent-blue);
+        }
+        .hero-glow {
+            position: absolute;
+            top: 20%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(58, 148, 255, 0.1) 0%, transparent 70%);
+            z-index: -1;
+            pointer-events: none;
+        }
+        .section-title {
+            font-size: 2.25rem;
+            font-weight: 700;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 px-6 py-4 flex justify-between items-center backdrop-blur-md border-b border-white/5">
+        <div class="text-xl font-bold tracking-tighter flex items-center gap-2">
+            <span style="color: var(--accent-blue)">/</span>
+            <span style="color: white">AQUA<span class="font-light opacity-70">CORE</span></span>
+        </div>
+        <div class="hidden md:flex gap-8 text-sm font-medium opacity-80">
+            <a href="#problem" class="nav-link">The Problem</a>
+            <a href="#solution" class="nav-link">Our Solution</a>
+            <a href="#impact" class="nav-link">Impact</a>
+            <a href="#team" class="nav-link">Team</a>
+        </div>
+        <a href="mailto:contact@bundlecore.com" class="px-4 py-2 text-xs font-bold border rounded hover:bg-blue-500/10 transition-all" style="border-color: var(--accent-blue); color: var(--accent-blue)">
+            CONTACT US
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex flex-col justify-center items-center px-6 text-center pt-20">
+        <div class="hero-glow"></div>
+        <div class="mono text-xs uppercase tracking-widest mb-4 opacity-60" style="color: var(--accent-blue)">Bringing Computation to the Abyss</div>
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 max-w-4xl leading-tight gradient-text">
+            Aquacore: Intelligence for the Underwater World
+        </h1>
+        <p class="text-lg md:text-xl text-slate max-w-2xl mb-10 leading-relaxed opacity-80" style="color: var(--text-slate)">
+            An advanced AI-enabled hydrophone system from <span class="text-white font-semibold">Bundlecore Labs</span>, bringing the "Underwater Internet of Things" to the deep ocean.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#solution" class="px-8 py-4 bg-white text-ocean-deep font-bold rounded hover:bg-opacity-90 transition-all" style="background-color: white; color: var(--ocean-deep)">
+                Explore Technology
+            </a>
+            <a href="#team" class="px-8 py-4 border border-white/20 rounded hover:bg-white/5 transition-all opacity-80">
+                Meet the Experts
+            </a>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section id="problem" class="py-24 px-6 max-w-6xl mx-auto">
+        <h2 class="section-title">The Invisible Challenge</h2>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <p class="text-lg leading-relaxed opacity-80" style="color: var(--text-slate)">
+                    Ocean monitoring beneath the surface is critical, yet most current surveillance relies on satellites or surface observations, leaving the <span class="text-white font-semibold">4D volume of the ocean</span> largely invisible.
+                </p>
+                <p class="text-lg leading-relaxed opacity-80" style="color: var(--text-slate)">
+                    Invisible threats—from pipeline leakages and submarine activity to endangered species distress—require real-time, autonomous detection a few hundred meters below the surface.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="mono text-xs mb-2" style="color: var(--accent-blue)">01. SECURITY</div>
+                    <div class="text-sm font-medium">Submerged pipeline leaks & national security threats.</div>
+                </div>
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="mono text-xs mb-2" style="color: var(--accent-blue)">02. ECOLOGY</div>
+                    <div class="text-sm font-medium">Monitoring endangered marine mammals & climate variables.</div>
+                </div>
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="mono text-xs mb-2" style="color: var(--accent-blue)">03. LOGISTICS</div>
+                    <div class="text-sm font-medium">Real-time vessel identification and port surveillance.</div>
+                </div>
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="mono text-xs mb-2" style="color: var(--accent-blue)">04. SAFETY</div>
+                    <div class="text-sm font-medium">Detection of large fish attacks near beach areas.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="solution" class="py-24 px-6 bg-white/5">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="section-title">AI-Enabled Hydrophonics</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-2xl border-t-4" style="border-top-color: var(--accent-blue)">
+                    <h3 class="text-xl font-bold mb-4">Edge Processing</h3>
+                    <p class="text-slate text-sm leading-relaxed opacity-70" style="color: var(--text-slate)">
+                        We bring large-scale computation power into the water. No more sending raw data to the surface—decisions are made at the point of capture.
+                    </p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl border-t-4" style="border-top-color: var(--accent-blue)">
+                    <h3 class="text-xl font-bold mb-4">Underwater IoT</h3>
+                    <p class="text-slate text-sm leading-relaxed opacity-70" style="color: var(--text-slate)">
+                        A network of smart sensors enabling real-time data sharing and coordinated monitoring across vast aquatic spaces.
+                    </p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl border-t-4" style="border-top-color: var(--accent-blue)">
+                    <h3 class="text-xl font-bold mb-4">Custom Algorithms</h3>
+                    <p class="text-slate text-sm leading-relaxed opacity-70" style="color: var(--text-slate)">
+                        While our built-in AI models detect common signatures, users can deploy their own algorithms for custom detection needs.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="py-24 px-6 max-w-6xl mx-auto">
+        <h2 class="section-title">Strategic Impact</h2>
+        <div class="grid md:grid-cols-4 gap-6">
+            <div class="text-center p-6 border border-white/10 rounded-xl">
+                <div class="text-3xl mb-2">⚓</div>
+                <div class="font-bold mb-2">Sea Ports</div>
+                <div class="text-xs opacity-60">Enhanced surveillance and vessel tracking.</div>
+            </div>
+            <div class="text-center p-6 border border-white/10 rounded-xl">
+                <div class="text-3xl mb-2">🛡️</div>
+                <div class="font-bold mb-2">National Defence</div>
+                <div class="text-xs opacity-60">Submarine detection and secure perimeter monitoring.</div>
+            </div>
+            <div class="text-center p-6 border border-white/10 rounded-xl">
+                <div class="text-3xl mb-2">🏗️</div>
+                <div class="font-bold mb-2">Infrastructure</div>
+                <div class="text-xs opacity-60">Passive acoustic surveillance for leakage detection.</div>
+            </div>
+            <div class="text-center p-6 border border-white/10 rounded-xl">
+                <div class="text-3xl mb-2">⚠️</div>
+                <div class="font-bold mb-2">Public Safety</div>
+                <div class="text-xs opacity-60">Real-time alerts for hazard identification.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-24 px-6 max-w-6xl mx-auto">
+        <h2 class="section-title">Founding Experts</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-6 gap-6">
+            <!-- Jagadees / Lead -->
+            <div class="glass-card p-6 rounded-xl flex flex-col items-center text-center">
+                <div class="w-20 h-20 bg-slate-800 rounded-full mb-4 flex items-center justify-center text-2xl font-bold" style="color: var(--accent-blue)">J</div>
+                <h3 class="font-bold">Jagadees</h3>
+                <p class="text-xs mono opacity-60 mb-3" style="color: var(--accent-blue)">Embedded Systems & IoT</p>
+                <p class="text-xs opacity-70 leading-relaxed">Senior Project Scientist at CARE, IIT Delhi. Expert in maritime sensing and system architecture.</p>
+            </div>
+            <!-- Mithun -->
+            <div class="glass-card p-6 rounded-xl flex flex-col items-center text-center">
+                <div class="w-20 h-20 bg-slate-800 rounded-full mb-4 flex items-center justify-center text-2xl font-bold" style="color: var(--accent-blue)">M</div>
+                <h3 class="font-bold">Dr. Mithun Parambath</h3>
+                <p class="text-xs mono opacity-60 mb-3" style="color: var(--accent-blue)">Deep-Tech Entrepreneur</p>
+                <p class="text-xs opacity-70 leading-relaxed">Specialist in semiconductors and photonics based in Berlin and Kerala.</p>
+            </div>
+            <!-- Vipin -->
+            <div class="glass-card p-6 rounded-xl flex flex-col items-center text-center">
+                <div class="w-20 h-20 bg-slate-800 rounded-full mb-4 flex items-center justify-center text-2xl font-bold" style="color: var(--accent-blue)">V</div>
+                <h3 class="font-bold">Vipin Thankam Sreedharan</h3>
+                <p class="text-xs mono opacity-60 mb-3" style="color: var(--accent-blue)">Bioinformatics & ML</p>
+                <p class="text-xs opacity-70 leading-relaxed">Software developer specializing in scalable tools for large-scale data analysis using ML.</p>
+            </div>
+            <!-- Govind -->
+            <div class="glass-card p-6 rounded-xl flex flex-col items-center text-center">
+                <div class="w-20 h-20 bg-slate-800 rounded-full mb-4 flex items-center justify-center text-2xl font-bold" style="color: var(--accent-blue)">G</div>
+                <h3 class="font-bold">Govind Kailas</h3>
+                <p class="text-xs mono opacity-60 mb-3" style="color: var(--accent-blue)">Platform & DevOps</p>
+                <p class="text-xs opacity-70 leading-relaxed">Expert in cloud infrastructure, container orchestration and marine IoT.</p>
+            </div>
+            <!-- Adithyan -->
+            <div class="glass-card p-6 rounded-xl flex flex-col items-center text-center">
+                <div class="w-20 h-20 bg-slate-800 rounded-full mb-4 flex items-center justify-center text-2xl font-bold" style="color: var(--accent-blue)">A</div>
+                <h3 class="font-bold">Adithyan</h3>
+                <p class="text-xs mono opacity-60 mb-3" style="color: var(--accent-blue)">Physical Oceanography</p>
+                <p class="text-xs opacity-70 leading-relaxed">Researcher at CSIR-NIO, specializing in numerical modeling and coastal processes.</p>
+            </div>
+            <!-- Naveen -->
+            <div class="glass-card p-6 rounded-xl flex flex-col items-center text-center">
+                <div class="w-20 h-20 bg-slate-800 rounded-full mb-4 flex items-center justify-center text-2xl font-bold" style="color: var(--accent-blue)">N</div>
+                <h3 class="font-bold">Naveen V Chandran</h3>
+                <p class="text-xs mono opacity-60 mb-3" style="color: var(--accent-blue)">Electrical Engineering</p>
+                <p class="text-xs opacity-70 leading-relaxed">Expert in power systems and grid operations with a focus on marine exploration AI.</p>
+            </div>
+        </div>
+        <div class="mt-12 text-center opacity-50 text-sm">
+            Proudly developed by the Bundlecore Labs team.
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-white/5 text-center">
+        <div class="text-lg font-bold mb-4 tracking-tighter flex items-center justify-center gap-2">
+            <span style="color: var(--accent-blue)">/</span>
+            <span>AQUA<span class="font-light opacity-70">CORE</span></span>
+        </div>
+        <div class="text-sm opacity-80 mb-6 text-slate-400">
+            Another awesome product from <a href="http://bundlecore.com" class="text-white font-semibold hover:text-blue-400 transition-colors underline decoration-blue-500/50">Bundlecore Labs</a>
+        </div>
+        <div class="flex justify-center gap-6 text-xs font-medium opacity-70 underline">
+            <a href="http://bundlecore.com" class="hover:text-blue-400 transition-colors" style="color: var(--text-light)">Website</a>
+            <a href="mailto:contact@bundlecore.com" class="hover:text-blue-400 transition-colors" style="color: var(--text-light)">Email</a>
+        </div>
+        <div class="mt-8 text-[10px] uppercase tracking-widest" style="color: var(--accent-blue)">
+            &copy; 2026 Aquacore | Bundlecore Labs Private Limited. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
